@@ -1,0 +1,22 @@
+# TODO: Jelajah Rasa Website Development
+
+- [x] Create index.html with HTML structure (header, navigation, main content, footer)
+- [x] Create style.css with responsive styling and Indonesian-inspired colors
+- [x] Create script.js with search functionality for filtering dishes
+- [x] Test the website by opening index.html in a browser
+- [x] Enhance style.css for more attractive display (gradients, fonts, animations)
+- [x] Add images to dishes in index.html (optimized to smaller sizes for better performance)
+- [x] Add category filters to dishes (assign categories like Sumatra, Java, Bali and add dropdown filter)
+- [x] Add star ratings to each dish (display-only, e.g., 4.5 stars with hover tooltip)
+- [x] Add "Like" button to each dish (heart icon with toggle functionality)
+- [x] Implement scroll-triggered animations for dish cards (fade in on scroll)
+- [x] Add loading spinner on page load
+- [x] Expand modal with additional info (ingredients, recipe link)
+- [x] Update script.js with logic for category filtering, ratings display, like button, animations, spinner
+- [x] Update style.css with styles for filters, ratings, like buttons, animations, spinner
+- [x] Update index.html with new HTML elements for filters, ratings, like buttons
+- [ ] Test all new interactive features in browser
+- [x] Add quiz feature with questions about Indonesian foods and general knowledge
+- [x] Add dark mode toggle button next to category filter
+- [x] Add language settings option for international language
+- [x] Update TODO.md with completed tasks

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jelajah Rasa: Ensiklopedia Kuliner Nusantara & Filosofinyaa</title>
+    <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+    <div id="loadingSpinner" class="spinner"></div>
+    <header>
+        <h1>Jelajah Rasa</h1>
+        <p>Ensiklopedia Kuliner Nusantara & Filosofinyaa</p>
+        <nav class="main-nav">
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#dishes" class="nav-link">Kuliner</a></li>
+                <li><a href="#quiz" class="nav-link">Quiz</a></li>
+                <li><a href="#contact" class="nav-link">Kontak Kami</a></li>
+            </ul>
+            <div class="nav-controls">
+                <input type="text" id="search" placeholder="Cari hidangan...">
+                <select id="categoryFilter">
+                    <option value="all">Semua Kategori</option>
+                    <option value="sumatra">Sumatra</option>
+                    <option value="java">Jawa</option>
+                    <option value="bali">Bali</option>
+                </select>
+                <button id="languageToggle" class="lang-btn">EN</button>
+                <button id="darkModeToggle" class="dark-mode-btn">🌙</button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="home">
+            <h2>Selamat Datang di Jelajah Rasa</h2>
+            <p>Kuliner Nusantara adalah warisan budaya yang kaya, mencerminkan keberagaman etnis, geografi, dan sejarah Indonesia. Setiap hidangan bukan hanya tentang rasa, tetapi juga filosofi kehidupan: kebersamaan, keseimbangan, dan penghormatan terhadap alam.</p>
+            <div class="about-content">
+                <h3>Tentang Jelajah Rasa</h3>
+                <p>Jelajah Rasa adalah platform digital yang didedikasikan untuk memperkenalkan dan melestarikan kekayaan kuliner Indonesia. Kami percaya bahwa makanan bukan hanya tentang nutrisi, tetapi juga tentang cerita, budaya, dan filosofi hidup.</p>
+                <div class="features">
+                    <div class="feature">
+                        <h4>🌶️ Eksplorasi Kuliner</h4>
+                        <p>Jelajahi berbagai hidangan tradisional dari seluruh Indonesia dengan deskripsi lengkap dan filosofi di baliknya.</p>
+                    </div>
+                    <div class="feature">
+                        <h4>🧠 Belajar Melalui Quiz</h4>
+                        <p>Test pengetahuan Anda tentang kuliner Nusantara melalui kuis interaktif yang menyenangkan.</p>
+                    </div>
+                    <div class="feature">
+                        <h4>🤝 Komunitas</h4>
+                        <p>Bergabunglah dengan komunitas pecinta kuliner Indonesia untuk berbagi pengalaman dan resep.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="dishes">
+            <h2>Hidangan Populer</h2>
+            <div class="dish" data-name="rendang" data-category="sumatra">
+                <img src="https://www.frisianflag.com/storage/app/media/uploaded-files/rendang-padang.jpg" alt="Rendang">
+                <h3>Rendang</h3>
+                <div class="rating">★★★★★ (5.0)</div>
+                <button class="like-btn">🤍</button>
+                <p>Rendang adalah hidangan daging sapi yang dimasak lama dengan santan dan rempah-rempah. Filosofi: Kesabaran dan ketekunan dalam mencapai kelezatan.</p>
+            </div>
+            <div class="dish" data-name="nasi goreng" data-category="java">
+                <img src="https://d1vbn70lmn1nqe.cloudfront.net/prod/wp-content/uploads/2025/03/11082616/5-Resep-Nasi-Goreng-Sederhana-hingga-Spesial-Mudah-dan-Praktis.jpg.webp" alt="Nasi Goreng">
+                <h3>Nasi Goreng</h3>
+                <div class="rating">★★★★★ (5.0)</div>
+                <button class="like-btn">❤️</button>
+                <p>Nasi goreng adalah nasi yang digoreng dengan bumbu dan bahan tambahan. Filosofi: Kreativitas dalam menggabungkan sisa bahan menjadi sesuatu yang baru dan lezat.</p>
+            </div>
+            <div class="dish" data-name="sate" data-category="java">
+                <img src="https://www.dapurkobe.co.id/wp-content/uploads/sate-ayam.jpg" alt="Sate">
+                <h3>Sate</h3>
+                <div class="rating">★★★★★ (5.0)</div>
+                <button class="like-btn">🤍</button>
+                <p>Sate adalah daging yang ditusuk dan dipanggang, disajikan dengan bumbu kacang. Filosofi: Kebersamaan, karena sate sering dinikmati bersama keluarga dan teman.</p>
+            </div>
+            <div class="dish" data-name="gudeg" data-category="java">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZUDHewERh-utw598uR-Te4u_vPFzUZuRAXg&s" alt="Gudeg">
+                <h3>Gudeg</h3>
+                <div class="rating">★★★★☆ (4.5)</div>
+                <button class="like-btn">🤍</button>
+                <p>Gudeg adalah nangka muda yang dimasak dengan santan dan gula jawa. Filosofi: Keseimbangan antara manis dan gurih, mencerminkan harmoni dalam hidup.</p>
+            </div>
+            <div class="dish" data-name="ayam goreng" data-category="bali">
+                <img src="https://assets.unileversolutions.com/v1/124411200.png" alt="Ayam Goreng">
+                <h3>Ayam Goreng</h3>
+                <div class="rating">★★★★☆ (4.5)</div>
+                <button class="like-btn">🤍</button>
+                <p>Ayam goreng adalah ayam yang digoreng dengan bumbu rempah. Filosofi: Kesederhanaan dan kelezatan dari bahan sederhana yang dimasak dengan hati.</p>
+            </div>
+        </section>
+        <section id="quiz">
+            <h2>Kuis Kuliner Nusantara</h2>
+            <p>Test pengetahuanmu tentang kuliner Indonesia! Jawab pertanyaan-pertanyaan berikut.</p>
+            <div id="quiz-container">
+                <div id="question-container">
+                    <h3 id="question">Pertanyaan akan muncul di sini</h3>
+                    <div id="options"></div>
+                </div>
+                <div id="result-container" style="display: none;">
+                    <h3 id="result">Hasil:</h3>
+                    <p id="score">Skor Anda: </p>
+                    <button id="restart-quiz">Mulai Lagi</button>
+                </div>
+                <button id="start-quiz">Mulai Kuis</button>
+                <button id="next-question" style="display: none;">Pertanyaan Berikutnya</button>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Kontak Kami</h2>
+            <p>Hubungi kami untuk pertanyaan, saran, atau kolaborasi terkait kuliner Nusantara.</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>📧 Email</h4>
+                        <p>info@jelajahrasa.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>📱 Sosial Media</h4>
+                        <p>@jelajahrasa_id</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>📍 Lokasi</h4>
+                        <p>Indonesia - Pusat Kuliner Nusantara</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Kirim Pesan</h3>
+                    <form id="contactForm">
+                        <input type="text" id="contactName" placeholder="Nama Anda" required>
+                        <input type="email" id="contactEmail" placeholder="Email Anda" required>
+                        <textarea id="contactMessage" placeholder="Pesan Anda..." required></textarea>
+                        <button type="submit">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Jelajah Rasa. Dibuat dengan cinta untuk kuliner Nusantara.</p>
+    </footer>
+    <!-- Modal -->
+    <div id="dishModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
